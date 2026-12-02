@@ -1,0 +1,5 @@
+train: C:\Users\cai17\Desktop\VehicleCountor\yolov5\data\mydata\train.txt
+val: C:\Users\cai17\Desktop\VehicleCountor\yolov5\data\mydata\val.txt
+
+nc: 1
+names: ["car"]
