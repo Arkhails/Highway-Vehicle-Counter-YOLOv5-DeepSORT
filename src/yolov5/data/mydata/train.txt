@@ -1,0 +1,3 @@
+C:\Users\cai17\Desktop\VehicleCountor\yolov5\data\mydata\images\2.jpg
+C:\Users\cai17\Desktop\VehicleCountor\yolov5\data\mydata\images\3.jpg
+C:\Users\cai17\Desktop\VehicleCountor\yolov5\data\mydata\images\5.jpg
