@@ -1,0 +1,56 @@
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# 虚拟环境
+venv/
+.venv/
+env/
+.env/
+
+# 模型权重
+*.pt
+*.pth
+*.ckpt
+*.pkl
+
+# YOLO 输出、wandb日志
+runs/
+wandb/
+logs/
+
+# 媒体文件
+*.mp4
+*.avi
+*.mov
+*.jpg
+*.png
+assets/*.png
+assets/*.jpg
+
+# IDE 配置
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# 系统垃圾
+.DS_Store
+Thumbs.db
